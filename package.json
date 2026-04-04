@@ -6,7 +6,7 @@
   "main": "src/index.js",
   "dependencies": {
     "animate.css": "4.1.1",
-    "lodash": "4.17.21",
+    "lodash": "4.18.1",
     "react": "17.0.2",
     "react-dom": "17.0.2",
     "react-scripts": "4.0.0"
